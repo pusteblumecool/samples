@@ -83,10 +83,7 @@
     "snare/MO_HA_snare_rip.wav",
     "snare/OLIVER_DWILLY_snare_tight_machine_attack.wav"
   ],
-  "stems": [
-    "stems/Let Her Go - Passenger (Audio) 2.flac",
-    "stems/unbenannt.flac"
-  ],
+  "stems": "stems/Let Her Go - Passenger (Audio) 2.flac",
   "tops": [
     "tops/91V_HT_145_drum_top_loop_energy.wav",
     "tops/SO_HB_152_perc_loop_metal_wings.wav"
