@@ -25,6 +25,7 @@
   "clap": "clap/KSHMR_sok5_clap_hand_medium_snappy.wav",
   "hat": [
     "hat/MO_HA_hat_marine.wav",
+    "hat/MO_HA_hat_soft.wav",
     "hat/SOPHIE_hihat_closed_04.wav"
   ],
   "hello": [
@@ -60,6 +61,9 @@
     "kk/KSHMR_sok5_kick_pop_modern.wav",
     "kk/KSHMR_sok5_stomp_gritty.wav",
     "kk/MO_DJH_808_shortdirt_C.wav",
+    "kk/MO_SAN_kick_heavy_but_soft.wav",
+    "kk/MO_TENNY_kick_soft_puffy.wav",
+    "kk/MO_UNF_kick_soft_subtlesmoke.wav",
     "kk/OS_ATL_kick_stoner.wav",
     "kk/SOPHIE_kick_dry_09.wav",
     "kk/SOPHIE_kick_dry_12.wav",
