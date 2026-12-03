@@ -87,7 +87,10 @@
     "stems/Let Her Go - Passenger (Audio) 2.flac",
     "stems/unbenannt.flac"
   ],
-  "tops": "tops/SO_HB_152_perc_loop_metal_wings.wav",
+  "tops": [
+    "tops/91V_HT_145_drum_top_loop_energy.wav",
+    "tops/SO_HB_152_perc_loop_metal_wings.wav"
+  ],
   "vox": [
     "vox/likeu.mp3",
     "vox/nobodyanciesu.mp3",
