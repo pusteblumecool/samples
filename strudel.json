@@ -11,7 +11,9 @@
   ],
   "XFile": [
     "XFile/KMRBI_GHS_synth_pluck_C.wav",
-    "XFile/MO_DJH_synth_distantfanfare_C.wav"
+    "XFile/MO_DJH_synth_distantfanfare_C.wav",
+    "XFile/SC_MS_glockenspiel_high_C.wav",
+    "XFile/ad4_plasticglockenspiel_08_v01_r05.wav"
   ],
   "breaks": [
     "breaks/DS_HT_150_drum_break_great.wav",
