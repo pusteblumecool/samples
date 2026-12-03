@@ -13,7 +13,18 @@
     "XFile/KMRBI_GHS_synth_pluck_C.wav",
     "XFile/MO_DJH_synth_distantfanfare_C.wav",
     "XFile/SC_MS_glockenspiel_high_C.wav",
-    "XFile/ad4_plasticglockenspiel_08_v01_r05.wav"
+    "XFile/ad4_plasticglockenspiel_08_v01_r05.wav",
+    "XFile/MO_FN_synth_fm_airgrab_ui_C.wav",
+    "XFile/MO_PHR_kick_boxy_hi.wav",
+    "XFile/MO_PHR_rim_garage_short.wav",
+    "XFile/MO_XP4_vocal_chord_pad_ps_Cmaj7.wav",
+    "XFile/MO_XP4_vocal_e_vowel_high_ps_C.wav",
+    "XFile/MO_XP4_vocal_fx_torn_ps_C.wav",
+    "XFile/MO_XP4_vocal_o_vowel_high_ps_C.wav",
+    "XFile/MO_XP4_vocal_o_vowel_ps_C.wav",
+    "XFile/MO_XP4_vocal_ooh_windchime_ps_Cmaj.wav",
+    "XFile/MO_XP4_vocal_pad_bubbly_ambient_phr_C.wav",
+    "XFile/MO_XP4_vocal_whuh_ps_C.wav"
   ],
   "breaks": [
     "breaks/DS_HT_150_drum_break_great.wav",
