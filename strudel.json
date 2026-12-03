@@ -23,6 +23,10 @@
     "breaks/TSP_OVERVIEW_WINGZ_172_drum_break_rollersmate_full.wav"
   ],
   "clap": "clap/KSHMR_sok5_clap_hand_medium_snappy.wav",
+  "fx": [
+    "fx/DS_GTH3_fx_lazer_being.wav",
+    "fx/sa"
+  ],
   "hat": [
     "hat/MO_HA_hat_marine.wav",
     "hat/MO_HA_hat_soft.wav",
