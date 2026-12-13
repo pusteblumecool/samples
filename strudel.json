@@ -65,7 +65,9 @@
     "hello/ZEN_GSG_134_bass_synth_loop_speed_C.wav",
     "hello/ZKLDK_Bass_Loop_Mixed_Mi_120_BPM_G#min(1).wav",
     "hello/dp_130_kit_loop_bossgaze_strum_guitar_Amaj.wav",
-    "hello/nw_bpid_80_acoustic_guitar_fly_lofi_Emaj.wav"
+    "hello/nw_bpid_80_acoustic_guitar_fly_lofi_Emaj.wav",
+    "hello/SA_MU_130_electric_guitar_loop_arp_chrome_chorus_Amaj.wav",
+    "hello/VOX_BILLYOTTO_110_synth_arp_retro_strangerflings_Amaj.wav"
   ],
   "hello_synth": [
     "hello_synth/KMRBI_GHS_synth_pluck_C.wav",
